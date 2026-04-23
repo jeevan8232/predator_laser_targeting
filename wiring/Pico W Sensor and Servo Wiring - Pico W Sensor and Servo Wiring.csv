@@ -1,0 +1,11 @@
+Component,Component Pin,Pico Pin (Physical/GPIO),Note
+Left PIR,OUT,GP14 (Pin 19),Already connected
+Center PIR,OUT,GP13 (Pin 17),Already connected
+Right PIR,OUT,GP12 (Pin 16),Already connected
+HC-SR04,Trig,GP15 (Pin 20),Output trigger
+HC-SR04,Echo,GP16 (Pin 21),Use a Voltage Divider (see below)
+Pan Servo,PWM/Signal,GP17 (Pin 22),Horizontal movement
+Tilt Servo,PWM/Signal,GP18 (Pin 24),Vertical movement
+Laser 1,Top,GP19 (Pin 25),Top of the triangle
+Laser 2,Bottom-Left,GP20 (Pin 26),Left base of triangle
+Laser 3,Bottom-Right,GP21 (Pin 27),Right base of triangle

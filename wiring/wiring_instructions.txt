@@ -1,0 +1,13 @@
+We are mixing 3.3V logic (the Pico) with 5V sensors (the HC-SR04). Do not plug the HC-SR04 directly into the Pico’s GPIO pins, or you will fry the board. We use a Logic Level Shifter to safely step the voltage down.
+
+Power Routing:
+
+Tie ALL Ground (GND) wires together.
+Connect the VCC of the Servos, PIRs, and HC-SR04 to the 5V VBUS pin of the Pico (or an external 5V rail).
+Connect the LV pin of the Level Shifter and the VCC of the Lasers to the 3.3V (3V3) pin.
+Data Pinout (Pico GPIO):
+
+PIR Sensors: Left -> GP12 | Center -> GP13 | Right -> GP14
+Servos: Pan -> GP15 | Tilt -> GP18
+Lasers: Top -> GP19 | Left -> GP20 | Right -> GP21
+Ultrasonic: Trig -> Level Shifter -> GP17 | Echo -> Level Shifter -> GP16
